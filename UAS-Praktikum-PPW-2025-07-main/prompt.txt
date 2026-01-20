@@ -1,0 +1,4 @@
+Berikn penjelasan terkait praktikum ini apa" aja yg harus di kumpul
+prinsip RESTful itu bagaimana?
+Berikan kepada saya langkah langkah pengerjaannya , tanpa memberikan code nya
+cara membuat data dummy pada seeder
